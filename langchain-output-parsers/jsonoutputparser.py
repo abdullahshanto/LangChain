@@ -11,9 +11,6 @@ llm = HuggingFaceEndpoint(
     task="text-generation"
 )
 
-model = ChatHuggingFace(llm=llm)
-
-parser = JsonOutputParser()
 
 
 
