@@ -5,11 +5,7 @@ from langchain_core.output_parsers import JsonOutputParser
 
 load_dotenv()
 
-# Define the model
-llm = HuggingFaceEndpoint(
-    repo_id="google/gemma-2-2b-it",
-    task="text-generation"
-)
+
 
 
 
