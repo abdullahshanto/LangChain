@@ -23,15 +23,3 @@ vector_store = Chroma(
     persist_directory="my_chroma_db",
 )
 
-# Each Document has text and optional metadata.
-documents = [
-    Document(
-        page_content="Jasprit Bumrah is a fast bowler known for yorkers.",
-        metadata={"team": "Mumbai Indians"},
-    ),
-    Document(
-        page_content="Ravindra Jadeja is an all-rounder who bats and bowls.",
-        metadata={"team": "Chennai Super Kings"},
-    ),
-]
-
