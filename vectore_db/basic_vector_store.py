@@ -9,6 +9,17 @@ from langchain_chroma import Chroma
 from langchain_core.documents import Document
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 
-l
+load_dotenv()  # Reads GOOGLE_API_KEY from the .env file.
+
+# Gemini converts text into embeddings (vectors).
+embeddings = GoogleGenerativeAIEmbeddings(
+    model="models/gemini-embedding-001"
+)
+
+# Chroma stores the documents and their vectors on your computer.
+vector_store = Chroma(
+    collection_name="ipl_players",
+    embedding_function=embeddings,
+    persist_directory="my_chroma_db",
 )
 
