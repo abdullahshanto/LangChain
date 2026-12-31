@@ -35,12 +35,3 @@ documents = [
     ),
 ]
 
-# Add documents to the vector store.
-vector_store.add_documents(documents, ids=["bumrah", "jadeja"])
-
-# Search by meaning, not just exact words.
-results = vector_store.similarity_search("Who is a bowler?", k=2)
-
-for document in results:
-    print(document.page_content)
-    print("Team:", document.metadata["team"])
